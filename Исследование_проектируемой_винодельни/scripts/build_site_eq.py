@@ -58,9 +58,9 @@ EXTRA = [
     dict(after="CR 3-10", ids=["Резерв"], obj="16", name="Насос пожаротушения ВПВ (1 раб. + 1 рез.)",
          maker="Grundfos", model="CR 45-2 A-F-A-E-HQQE (96122799)", p="7,5", qty="2", photo="B21",
          doc="https://www.solarics.de/cdn/shop/files/96122799_CR_452_AFAEHQQE.pdf"),
-    dict(after="KD100", ids=["—"], obj="15", name="Дизель-генератор — резервный источник I и II категорий (не ЭП)",
-         maker="Kohler SDMO", model="J88 (80/88 кВА, 400 В)", p="—", qty="1", photo="B17",
-         doc="https://techcomm.rehlko.com/techcomm/pdf/g5642.pdf"),
+    dict(after="Kohler SDMO J110", ids=["—"], obj="15", name="Дизель-генератор — резервный источник I и II категорий (не ЭП; фото — модель той же серии J)",
+         maker="Kohler SDMO", model="J110 (100/110 кВА, 400 В)", p="—", qty="1", photo="B17",
+         doc=None),
     dict(after="C10000", ids=["—"], obj="20", name="Агродрон — заряжается от C10000 (сам дрон не ЭП)",
          maker="DJI", model="Agras T50", p="—", qty="1", photo="C1", doc="https://ag.dji.com/t50/specs"),
 ]

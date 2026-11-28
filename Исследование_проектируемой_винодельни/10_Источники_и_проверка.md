@@ -2,7 +2,7 @@
 
 Дата проверки ссылок: **16.11.2026** (новые ссылки файлов 03, 12, 13 — 22.11.2026). Реестр собран автоматически из всех файлов папки (`01`–`13`, включая листы xlsx) и из входных данных экономической модели. Скрипты: `scripts/10/check_urls.sh` (проверка curl), `scripts/10/build_10.py` (сборка).
 
-Всего уникальных ссылок: **428**. Итог проверки: Открыта — 395; Закрыта для автоматической проверки — 14; Адрес API — 8; 404 — 6; Таймаут / ошибка — 5.
+Всего уникальных ссылок: **433**. Итог проверки: Открыта — 400; Закрыта для автоматической проверки — 14; Адрес API — 8; 404 — 6; Таймаут / ошибка — 5.
 
 ## 1. Как оценивалась достоверность
 
@@ -13,9 +13,9 @@
 | [С] | Сайт предприятия | Данные со слов компании; не инженерные исходные данные | 5 |
 | [Р] | Реестры и агрегаторы | Вторичный (агрегатор реестров); финансы — оценки сервиса; сверять с stat.gov.kz/kgd.gov.kz | 4 |
 | [ОФ] | Официальные организации | Высокая (госорган, сетевая компания, Нацбанк) | 27 |
-| [НПА/НТД] | Законы, правила, нормы | Высокая по содержанию; действующую редакцию сверять на adilet.zan.kz | 110 |
+| [НПА/НТД] | Законы, правила, нормы | Высокая по содержанию; действующую редакцию сверять на adilet.zan.kz | 112 |
 | [Нау] | Научные и отраслевые публикации | Высокая для удельных показателей и методик | 25 |
-| [Кат] | Каталоги и паспорта производителей | Основа статуса ТИПОВОЕ (паспорт/каталог производителя) | 139 |
+| [Кат] | Каталоги и паспорта производителей | Основа статуса ТИПОВОЕ (паспорт/каталог производителя) | 142 |
 | [Дилер/Магазин] | Дилеры и магазины | Средняя: цены и характеристики сверять с производителем | 50 |
 | [Б/у] | Объявления б/у | Низкая: только порядок величины | 3 |
 | [СМИ] | СМИ, блоги, обзоры | Средняя/низкая: факты событий; цифры — заявления; реклама помечена | 54 |
@@ -125,7 +125,7 @@
 | 77 | Весы платформенные 3 т для ящиков/контейнеров с виноградом (терминал) — IND570 (корпус harsh/panel) + платформ | [mt.com/dam/ind/MTA/Platforms/Brochures/New_K-Line/PFK/PFK](https://mt.com/dam/ind/MTA/Platforms/Brochures/New_K-Line/PFK/PFK) | [Кат] | 03 | Закрыта для автоматической проверки (403) — проверить в браузере |
 | 78 | Насосная станция повышения давления (2 насоса с ЧРП) — Hydro Multi-E 2 CRE 5-5 (91048855) | [res.cloudinary.com/sonepar-fr/raw/upload/s--ET6Aka3j--/v1…](https://res.cloudinary.com/sonepar-fr/raw/upload/s--ET6Aka3j--/v1/documents/6879/91048855_Fiche.pdf) | [Кат] | 03 | Открыта |
 | 79 | Импеллерный насос (ременной, 2 скорости) — GR MAJOR 60 (2-скор.) | [sealing.com.ua/wa-data/public/site/docs/LIVERANI_%D0%A1at…](https://sealing.com.ua/wa-data/public/site/docs/LIVERANI_%D0%A1atalog_GR.pdf) | [Кат] | 03 | Открыта |
-| 80 | Собственные нужды ДГУ: подогреватель охлаждающей жидкости, зарядное АКБ — KD100 (60 Гц, США) — опции | [techcomm.rehlko.com/techcomm/pdf/g5642.pdf](https://techcomm.rehlko.com/techcomm/pdf/g5642.pdf) | [Кат] | 03 | Открыта |
+| 80 | Собственные нужды ДГУ: подогреватель охлаждающей жидкости, зарядное АКБ — Kohler SDMO J110 — подогреватель ОЖ | [techcomm.rehlko.com/techcomm/pdf/g5642.pdf](https://techcomm.rehlko.com/techcomm/pdf/g5642.pdf) | [Кат] | 03 | Открыта |
 | 81 | Осевой настенный вентилятор вытяжки CO2 (нижняя зона) — OV 4D 450 | [ventilation-system.com/product/ov-4d-450/](https://ventilation-system.com/product/ov-4d-450/) | [Кат] | 03 | Открыта |
 | 82 | Накопительный водонагреватель 462 л с фланцевым ТЭН 12 кВт — OKCE 500 S + TPK 210-12 | [voltar.com.ua/uploads/files/document/Drazice_vandens_sild…](https://voltar.com.ua/uploads/files/document/Drazice_vandens_sildytuvu_katalogas_en.pdf) | [Кат] | 03 | Открыта |
 | 83 | Винтовой компрессор (альтернатива) — G 7 / G 11 | [www.atlascopco.com/content/dam/atlas-copco/local-countrie…](https://www.atlascopco.com/content/dam/atlas-copco/local-countries/new-zealand/documents/G%202-90_Wuxi%20_leaflet_EN_2935081344.pdf) | [Кат] | 03 | Открыта |
@@ -493,22 +493,27 @@
 | 410 | — | [api.grundfos.com/literature/Grundfosliterature-1073108.pdf](https://api.grundfos.com/literature/Grundfosliterature-1073108.pdf) | [Кат] | 14 | Открыта |
 | 411 | — | [api.grundfos.com/literature/Grundfosliterature-145819.pdf](https://api.grundfos.com/literature/Grundfosliterature-145819.pdf) | [Кат] | 14 | Открыта |
 | 412 | — | [assets.danfoss.com/documents/272870/AJ300847815559en-0001…](https://assets.danfoss.com/documents/272870/AJ300847815559en-000101.pdf) | [Кат] | 14 | Открыта |
-| 413 | — | [ecoportal.kz/Rubric/RubService/LoadFile/4687](https://ecoportal.kz/Rubric/RubService/LoadFile/4687) | [Кат] | 14 | Открыта |
-| 414 | — | [modernization.kz/api/uploads/uploads/documents/22-11-2025…](https://modernization.kz/api/uploads/uploads/documents/22-11-2025/svod-potrebnost-2026-2029-gody.pdf) | [Кат] | 14 | Открыта |
-| 415 | — | [prod.xylem.com/siteassets/brand/lowara/resources/technica…](https://prod.xylem.com/siteassets/brand/lowara/resources/technical-brochure/191002071_m_01-2024_esv-50hz_en.pdf) | [Кат] | 14 | Открыта |
-| 416 | — | [www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F_…](https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F_EN-datasheet_50Hz.pdf) | [Кат] | 14 | Открыта |
-| 417 | — | [zakon.uchet.kz/rus/docs/V1500010403](https://zakon.uchet.kz/rus/docs/V1500010403) | [НПА/НТД] | 14 | Открыта |
-| 418 | — | [zakon.uchet.kz/rus/docs/V2000021269](https://zakon.uchet.kz/rus/docs/V2000021269) | [НПА/НТД] | 14 | Открыта |
-| 419 | — | [zakon.uchet.kz/rus/docs/V2100022057](https://zakon.uchet.kz/rus/docs/V2100022057) | [НПА/НТД] | 14 | Открыта |
-| 420 | — | [zakon.uchet.kz/rus/docs/Z1800000204](https://zakon.uchet.kz/rus/docs/Z1800000204) | [НПА/НТД] | 14 | Открыта |
-| 421 | — | [esalmaty.kz/ru/business-tariffs](https://esalmaty.kz/ru/business-tariffs) | [ОФ] | 14 | Открыта |
-| 422 | — | [kegoc.kz/en/about/investicionnye-proekty/18393/](https://kegoc.kz/en/about/investicionnye-proekty/18393/) | [ОФ] | 14 | Открыта |
-| 423 | — | [www.azhk.kz/images/260407-z-3.xlsx](https://www.azhk.kz/images/260407-z-3.xlsx) | [ОФ] | 14 | Открыта |
-| 424 | — | [www.azhk.kz/images/260804-x-1.xlsx](https://www.azhk.kz/images/260804-x-1.xlsx) | [ОФ] | 14 | Открыта |
-| 425 | Источник мощностей — таблица АЖК «Информация о резерве, наличии свободных и доступных мощностей… сетей 35 кВ и | [www.azhk.kz/images/aaa/tech-nine/9.pdf](https://www.azhk.kz/images/aaa/tech-nine/9.pdf) | [ОФ] | 14 | Открыта |
-| 426 | — | [www.azhk.kz/ru/podklyuchenie-k-setyam-elektrosnabzheniya](https://www.azhk.kz/ru/podklyuchenie-k-setyam-elektrosnabzheniya) | [ОФ] | 14 | Открыта |
-| 427 | — | [www.azhk.kz/ru/spetsialnye-razdely/all-graphics](https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics) | [ОФ] | 14 | Открыта |
-| 428 | — | [www.gov.kz/memleket/entities/water/press/news/details/117…](https://www.gov.kz/memleket/entities/water/press/news/details/1174197?lang=ru) | [ОФ] | 14 | Открыта |
+| 413 | Узел LoRaWAN для датчиков SDI-12 (TEROS 12) — SDI-12-LB-IN865 (аккумулятор Li-SOCl₂ 8500 мА·ч, выход 12 В для | [cdn.shopify.com/s/files/1/0067/0249/7890/files/Datasheet-…](https://cdn.shopify.com/s/files/1/0067/0249/7890/files/Datasheet-SDI-12-LB-SDI-12_to_LoRaWAN_converter.pdf) | [Кат] | 14 | Открыта |
+| 414 | — | [docs.rakwireless.com/product-categories/wisgate/rak7289v2…](https://docs.rakwireless.com/product-categories/wisgate/rak7289v2/datasheet/) | [Кат] | 14 | Открыта |
+| 415 | — | [ecoportal.kz/Rubric/RubService/LoadFile/4687](https://ecoportal.kz/Rubric/RubService/LoadFile/4687) | [Кат] | 14 | Открыта |
+| 416 | — | [modernization.kz/api/uploads/uploads/documents/22-11-2025…](https://modernization.kz/api/uploads/uploads/documents/22-11-2025/svod-potrebnost-2026-2029-gody.pdf) | [Кат] | 14 | Открыта |
+| 417 | — | [oeno-one.eu/article/view/3102](https://oeno-one.eu/article/view/3102) | [Кат] | 14 | Открыта |
+| 418 | — | [prod.xylem.com/siteassets/brand/lowara/resources/technica…](https://prod.xylem.com/siteassets/brand/lowara/resources/technical-brochure/191002071_m_01-2024_esv-50hz_en.pdf) | [Кат] | 14 | Открыта |
+| 419 | — | [www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F_…](https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F_EN-datasheet_50Hz.pdf) | [Кат] | 14 | Открыта |
+| 420 | — | [zakon.uchet.kz/rus/docs/V1500010403](https://zakon.uchet.kz/rus/docs/V1500010403) | [НПА/НТД] | 14 | Открыта |
+| 421 | — | [zakon.uchet.kz/rus/docs/V1500010730](https://zakon.uchet.kz/rus/docs/V1500010730) | [НПА/НТД] | 14 | Открыта |
+| 422 | — | [zakon.uchet.kz/rus/docs/V1700015954](https://zakon.uchet.kz/rus/docs/V1700015954) | [НПА/НТД] | 14 | Открыта |
+| 423 | — | [zakon.uchet.kz/rus/docs/V2000021269](https://zakon.uchet.kz/rus/docs/V2000021269) | [НПА/НТД] | 14 | Открыта |
+| 424 | — | [zakon.uchet.kz/rus/docs/V2100022057](https://zakon.uchet.kz/rus/docs/V2100022057) | [НПА/НТД] | 14 | Открыта |
+| 425 | — | [zakon.uchet.kz/rus/docs/Z1800000204](https://zakon.uchet.kz/rus/docs/Z1800000204) | [НПА/НТД] | 14 | Открыта |
+| 426 | — | [esalmaty.kz/ru/business-tariffs](https://esalmaty.kz/ru/business-tariffs) | [ОФ] | 14 | Открыта |
+| 427 | — | [kegoc.kz/en/about/investicionnye-proekty/18393/](https://kegoc.kz/en/about/investicionnye-proekty/18393/) | [ОФ] | 14 | Открыта |
+| 428 | — | [www.azhk.kz/images/260407-z-3.xlsx](https://www.azhk.kz/images/260407-z-3.xlsx) | [ОФ] | 14 | Открыта |
+| 429 | — | [www.azhk.kz/images/260804-x-1.xlsx](https://www.azhk.kz/images/260804-x-1.xlsx) | [ОФ] | 14 | Открыта |
+| 430 | Источник мощностей — таблица АЖК «Информация о резерве, наличии свободных и доступных мощностей… сетей 35 кВ и | [www.azhk.kz/images/aaa/tech-nine/9.pdf](https://www.azhk.kz/images/aaa/tech-nine/9.pdf) | [ОФ] | 14 | Открыта |
+| 431 | — | [www.azhk.kz/ru/podklyuchenie-k-setyam-elektrosnabzheniya](https://www.azhk.kz/ru/podklyuchenie-k-setyam-elektrosnabzheniya) | [ОФ] | 14 | Открыта |
+| 432 | — | [www.azhk.kz/ru/spetsialnye-razdely/all-graphics](https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics) | [ОФ] | 14 | Открыта |
+| 433 | — | [www.gov.kz/memleket/entities/water/press/news/details/117…](https://www.gov.kz/memleket/entities/water/press/news/details/1174197?lang=ru) | [ОФ] | 14 | Открыта |
 
 ## 3. Неоткрывшиеся ссылки и их влияние на выводы
 
