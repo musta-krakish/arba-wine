@@ -23,28 +23,45 @@ IMG_DIR = SITE / "img" / "eq"
 PHOTOS = HERE / "data" / "photos.json"
 XLSX = ROOT / "03_Ведомость_электроприемников.xlsx"
 
-# № ЭП → id фото (одна модель на несколько ЭП — одна карточка)
-PHOTO_OF = {
-    1: "A1", 2: "A2", 3: "C17", 4: "A3", 6: "A4", 7: "A5",
-    8: "C16", 9: "A6", 10: "A7", 11: "A8", 12: "A9", 13: "A10",
-    14: "A11", 15: "A11", 16: "A12", 17: "C14", 18: "A13", 19: "A14", 20: "A15", 21: "A16", 22: "A17", 23: "A18",
-    24: "A19", 25: "C15", 28: "A20", 29: "A21", 30: "B1", 31: "B2", 34: "B3", 47: "B3", 61: "B3", 35: "B4",
-    36: "B5", 37: "B6", 39: "B7", 41: "B8", 42: "B9", 44: "B10", 45: "B11", 46: "B13", 48: "B14",
-    50: "B15", 51: "B16", 52: "B18", 56: "B18", 53: "B17", 54: "B19", 55: "B20",
-    58: "C2", 59: "C3", 60: "C4", 62: "C5", 63: "C6",
-    64: "B22", 65: "C7", 66: "C8", 67: "C9", 68: "C10", 69: "C10", 70: "C11", 72: "C12", 73: "C13",
-}
-# Объединение строк ведомости в одну карточку (одинаковая модель)
-GROUP_KEY = {47: 34, 61: 34, 15: 14, 69: 68}
-# Карточки вне листа «Ведомость»: пожарные насосы (лист «Резерв_пожарные»), сама ДГУ (источник, не ЭП), дрон
+# Модель (начало строки «Модель» в 03) → id фото. Привязка по модели, а не по № ЭП: номера сдвигаются при правках ведомости.
+PHOTO_BY_MODEL = [
+    ("TOP 5", "A1"), ("EVP1", "A2"), ("XPlus", "C17"), ("XPro", "A3"), ("Tramoggia", "A4"), ("TVC 3", "A5"), ("HDS 8/18", "C16"),
+    ("Bacchus", "A6"), ("CIP Manual", "A7"), ("EKW 1500", "A8"), ("SM 10 T", "A9"), ("PN 30", "A10"), ("T60", "A11"), ("CPG", "A12"),
+    ("OV 4D", "C14"), ("GDA 4350", "A13"), ("EV220B", "A14"), ("DN33", "A15"), ("LOBEV", "A16"), ("FRM", "A17"), ("FRC", "A18"),
+    ("SP100", "A19"), ("РИП-12", "C15"), ("Super DEE", "A20"), ("Tartarcheck", "A21"), ("58/350", "B1"), ("ДЭ-4", "B2"),
+    ("FTXM35R", "B3"), ("OKCE", "B4"), ("1306 Y", "B5"), ("6012W", "B6"), ("1580", "B7"), ("SK10", "B8"), ("Rotoplat", "B9"),
+    ("SHARP 20", "B10"), ("IND570", "B11"), ("1000 Lux", "B13"), ("Скат", "B14"), ("HAEevo", "B15"), ("TAEevo", "B16"),
+    ("CR 15-3", "B18"), ("KD100", "B17"), ("SP 7", "B19"), ("Hydro Multi-E", "B20"), ("CR 3-10", "B18"), ("C10000", "C2"),
+    ("Mavic 3", "C3"), ("ION-PRO", "C4"), ("Победа", "C5"), ("Арклайн", "C6"), ("CR 95-2", "B18"), ("NetaJet", "C7"),
+    ("NMC-PRO", "C8"), ("Azud Helix", "C9"), ("S-390", "C10"), ("TEROS", "C11"), ("Vantage", "C12"), ("WisGate", "C13"),
+]
+# Объединение строк ведомости в одну карточку: ключ — начало модели
+MERGE = ("T60", "1000 Lux", "FTXM35R", "S-390")
+
+
+def photo_of(model):
+    for pref, pid in PHOTO_BY_MODEL:
+        if str(model).startswith(pref):
+            return pid
+    return None
+
+
+def group_of(maker, model):
+    for pref in MERGE:
+        if str(model).startswith(pref):
+            return (str(maker).split(" ")[0], pref)
+    return (maker, model)
+
+
+# Карточки вне листа «Ведомость»: пожарные насосы (лист «Резерв_пожарные»), сама ДГУ (источник, не ЭП), дрон; after — начало модели
 EXTRA = [
-    dict(after=56, ids=["Резерв"], obj="16", name="Насос пожаротушения ВПВ (1 раб. + 1 рез.)",
+    dict(after="CR 3-10", ids=["Резерв"], obj="16", name="Насос пожаротушения ВПВ (1 раб. + 1 рез.)",
          maker="Grundfos", model="CR 45-2 A-F-A-E-HQQE (96122799)", p="7,5", qty="2", photo="B21",
          doc="https://www.solarics.de/cdn/shop/files/96122799_CR_452_AFAEHQQE.pdf"),
-    dict(after=53, ids=["—"], obj="15", name="Дизель-генератор — резервный источник I и II категорий (не ЭП)",
+    dict(after="KD100", ids=["—"], obj="15", name="Дизель-генератор — резервный источник I и II категорий (не ЭП)",
          maker="Kohler SDMO", model="J88 (80/88 кВА, 400 В)", p="—", qty="1", photo="B17",
          doc="https://techcomm.rehlko.com/techcomm/pdf/g5642.pdf"),
-    dict(after=58, ids=["—"], obj="20", name="Агродрон — заряжается от C10000 (сам дрон не ЭП)",
+    dict(after="C10000", ids=["—"], obj="20", name="Агродрон — заряжается от C10000 (сам дрон не ЭП)",
          maker="DJI", model="Agras T50", p="—", qty="1", photo="C1", doc="https://ag.dji.com/t50/specs"),
 ]
 NO_BRAND = ("НЕИЗВЕСТНО", "не выбран", "требует уточнения", "—", "", None)
@@ -119,13 +136,13 @@ def build(photos):
     cards = OrderedDict()
     for r in rows:
         no = r["№ ЭП"]
-        key = GROUP_KEY.get(no, no)
         maker, model = r["Производитель"], r["Модель"]
+        key = group_of(maker, model)
         has_brand = maker not in NO_BRAND and not str(maker).startswith(("требует", "НЕИЗВ", "не выбран"))
         if not has_brand:
             continue
         c = cards.setdefault(key, dict(ids=[], objs=[], name=r["Наименование"], maker=maker, model=model,
-                                       p=fmt(r["Pн ед., кВт"], 3), qty=0, photo=PHOTO_OF.get(no),
+                                       p=fmt(r["Pн ед., кВт"], 3), qty=0, photo=photo_of(model), first_model=str(model),
                                        doc=(r.get("Ссылка на паспорт / каталог") or "").split(" ; ")[0]))
         c["ids"].append(str(no))
         ob = str(r["№ объекта"])
@@ -136,7 +153,7 @@ def build(photos):
     for key, c in cards.items():
         ordered.append(dict(c, obj=", ".join(c["objs"]), qty=fmt(c["qty"])))
         for e in EXTRA:
-            if e["after"] == key:
+            if c["first_model"].startswith(e["after"]):
                 ordered.append(e)
 
     def card_html(c):

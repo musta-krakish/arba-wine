@@ -2,7 +2,7 @@
 
 Дата проверки ссылок: **16.11.2026** (новые ссылки файлов 03, 12, 13 — 22.11.2026). Реестр собран автоматически из всех файлов папки (`01`–`13`, включая листы xlsx) и из входных данных экономической модели. Скрипты: `scripts/10/check_urls.sh` (проверка curl), `scripts/10/build_10.py` (сборка).
 
-Всего уникальных ссылок: **406**. Итог проверки: Открыта — 373; Закрыта для автоматической проверки — 14; Адрес API — 8; 404 — 6; Таймаут / ошибка — 5.
+Всего уникальных ссылок: **428**. Итог проверки: Открыта — 395; Закрыта для автоматической проверки — 14; Адрес API — 8; 404 — 6; Таймаут / ошибка — 5.
 
 ## 1. Как оценивалась достоверность
 
@@ -12,11 +12,11 @@
 |---|---|---|---|
 | [С] | Сайт предприятия | Данные со слов компании; не инженерные исходные данные | 5 |
 | [Р] | Реестры и агрегаторы | Вторичный (агрегатор реестров); финансы — оценки сервиса; сверять с stat.gov.kz/kgd.gov.kz | 4 |
-| [ОФ] | Официальные организации | Высокая (госорган, сетевая компания, Нацбанк) | 19 |
-| [НПА/НТД] | Законы, правила, нормы | Высокая по содержанию; действующую редакцию сверять на adilet.zan.kz | 106 |
+| [ОФ] | Официальные организации | Высокая (госорган, сетевая компания, Нацбанк) | 27 |
+| [НПА/НТД] | Законы, правила, нормы | Высокая по содержанию; действующую редакцию сверять на adilet.zan.kz | 110 |
 | [Нау] | Научные и отраслевые публикации | Высокая для удельных показателей и методик | 25 |
-| [Кат] | Каталоги и паспорта производителей | Основа статуса ТИПОВОЕ (паспорт/каталог производителя) | 130 |
-| [Дилер/Магазин] | Дилеры и магазины | Средняя: цены и характеристики сверять с производителем | 49 |
+| [Кат] | Каталоги и паспорта производителей | Основа статуса ТИПОВОЕ (паспорт/каталог производителя) | 139 |
+| [Дилер/Магазин] | Дилеры и магазины | Средняя: цены и характеристики сверять с производителем | 50 |
 | [Б/у] | Объявления б/у | Низкая: только порядок величины | 3 |
 | [СМИ] | СМИ, блоги, обзоры | Средняя/низкая: факты событий; цифры — заявления; реклама помечена | 54 |
 | [Гео/Данные] | Карты, климат, рельеф, почвы | Открытые данные и модели (OSM, реанализ, ЦМР); не обследование | 11 |
@@ -86,7 +86,7 @@
 | 38 | TEROS 11/12 User Manual, METER | [data.ornldaac.earthdata.nasa.gov/public/above/Permafrost_…](https://data.ornldaac.earthdata.nasa.gov/public/above/Permafrost_ActiveLayer_NSlope/comp/20587_TEROS11-12_Manual_Web.pdf) | [Гео/Данные] | 03, 08 | Открыта |
 | 39 | Пожарный насос ВПВ (вариант 2×2,5 л/с) — CRI 15-3 (96502002) | [anglianpumping.com/app/uploads/2023/03/96502002_CRI_15-3_…](https://anglianpumping.com/app/uploads/2023/03/96502002_CRI_15-3_A-FGJ-I-V-HQQV.pdf) | [Дилер/Магазин] | 03 | Открыта |
 | 40 | Скважинный насос — SP 7-17 | [anglianpumping.com/app/uploads/2023/03/98699158_SP_7-17.pdf](https://anglianpumping.com/app/uploads/2023/03/98699158_SP_7-17.pdf) | [Дилер/Магазин] | 03 | Открыта |
-| 41 | Приточная установка с электрокалорифером — 1000 Lux (калорифер 14,4 кВт) | [breezart.ru/catalog/1000-lux/](https://breezart.ru/catalog/1000-lux/) | [Дилер/Магазин] | 03 | Открыта |
+| 41 | — | [breezart.ru/catalog/1000-lux/](https://breezart.ru/catalog/1000-lux/) | [Дилер/Магазин] | 03 | Открыта |
 | 42 | Приточная установка с водяным калорифером (вариант при газовой котельной) — 2000 Aqua | [breezart.ru/catalog/2000-aqua/](https://breezart.ru/catalog/2000-aqua/) | [Дилер/Магазин] | 03 | Открыта |
 | 43 | Пневмопресс мембранный (альтернатива) — Velvet 34 | [dme1923.com/wp-content/uploads/2024/07/04c_Vel003NV_ITA.pdf](https://dme1923.com/wp-content/uploads/2024/07/04c_Vel003NV_ITA.pdf) | [Дилер/Магазин] | 03 | Открыта |
 | 44 | Гребнеотделитель-дробилка — Kappa 15 | [dme1923.com/wp-content/uploads/2025/04/02a_Kappa002NV_ITA…](https://dme1923.com/wp-content/uploads/2025/04/02a_Kappa002NV_ITA.pdf) | [Дилер/Магазин] | 03 | Открыта |
@@ -99,7 +99,7 @@
 | 51 | Паллетообмотчик стретч-плёнкой (поворотный стол) — Rotoplat 508 | [www.springpack.co.uk/wp/wp-content/uploads/2025/01/Rotopl…](https://www.springpack.co.uk/wp/wp-content/uploads/2025/01/Rotoplat-508-708-User-Manual.pdf) | [Дилер/Магазин] | 03 | Открыта |
 | 52 | DJI Agras T50 — Specs | [ag.dji.com/t50/specs](https://ag.dji.com/t50/specs) | [Кат] | 03, 08 | Открыта |
 | 53 | DJI Agras T55 — Specs | [ag.dji.com/t55/specs](https://ag.dji.com/t55/specs) | [Кат] | 03, 08 | Открыта |
-| 54 | Grundfos CR, CRI, CRN 50 Hz data booklet | [api.grundfos.com/literature/Grundfosliterature-6014742.pdf](https://api.grundfos.com/literature/Grundfosliterature-6014742.pdf) | [Кат] | 03, 08 | Открыта |
+| 54 | Grundfos CR, CRI, CRN 50 Hz data booklet | [api.grundfos.com/literature/Grundfosliterature-6014742.pdf](https://api.grundfos.com/literature/Grundfosliterature-6014742.pdf) | [Кат] | 03, 08, 14 | Открыта |
 | 55 | Шкаф хранения и зарядки Li-ion АКБ БПЛА — ION-PRO-90 CHARGE IO90.195.120.PC.WDC | [asecos.nt-rt.ru/images/manuals/3-shkafy-batarry_ION_eng.pdf](https://asecos.nt-rt.ru/images/manuals/3-shkafy-batarry_ION_eng.pdf) | [Кат] | 03 | Открыта |
 | 56 | Электропарогенератор — Bacchus Industrial 14,6 кВт | [assets.3.commercebuild.com/d5f80a936b5655dd7584ccc31173fc…](https://assets.3.commercebuild.com/d5f80a936b5655dd7584ccc31173fc59/contents/ckfinder/images/Downloads-Tab-Brochures/Tecnovap-brochures/Bacchus_Industrial_EN_compressed.pdf) | [Кат] | 03 | Открыта |
 | 57 | Azud Helix Automatic 201 | [azud.com/wp-content/uploads/2023/02/AZUD_HELIX_AUTO_201-E…](https://azud.com/wp-content/uploads/2023/02/AZUD_HELIX_AUTO_201-ENG.pdf) | [Кат] | 03, 08 | **Не открывается (404)** |
@@ -201,9 +201,9 @@
 | 143 | Портал земельных торгов | [e-auction.gosreestr.kz/](https://e-auction.gosreestr.kz/) | [ОФ] | 06 | Не ответил (таймаут) |
 | 144 | Публичная кадастровая карта (НАО «Правительство для граждан») | [map.gov4c.kz/egkn/](https://map.gov4c.kz/egkn/) | [ОФ] | 06 | Открыта |
 | 145 | АО «АЖК». Исполнение инвестпрограммы (ПСД реконструкции ПС-68И «Шелек») — из 04 | [www.azhk.kz/images/260901-x-1.xlsx](https://www.azhk.kz/images/260901-x-1.xlsx) | [ОФ] | 06 | Открыта |
-| 146 | АО «АЖК». Информация о резерве, наличии свободных и доступных мощностей… сетей 35 кВ и выше за 3 кв. 2026 г. ( | [www.azhk.kz/images/261005-x-1.xlsx](https://www.azhk.kz/images/261005-x-1.xlsx) | [ОФ] | 06 | Открыта |
+| 146 | АО «АЖК». Информация о резерве, наличии свободных и доступных мощностей… сетей 35 кВ и выше за 3 кв. 2026 г. ( | [www.azhk.kz/images/261005-x-1.xlsx](https://www.azhk.kz/images/261005-x-1.xlsx) | [ОФ] | 06, 14 | Открыта |
 | 147 | АО «АЖК». Есикский РЭС | [www.azhk.kz/ru/company/region/esikskii](https://www.azhk.kz/ru/company/region/esikskii) | [ОФ] | 06 | Открыта |
-| 148 | АО «АЖК». Шелекский РЭС | [www.azhk.kz/ru/company/region/shelekskii](https://www.azhk.kz/ru/company/region/shelekskii) | [ОФ] | 06 | Открыта |
+| 148 | АО «АЖК». Шелекский РЭС | [www.azhk.kz/ru/company/region/shelekskii](https://www.azhk.kz/ru/company/region/shelekskii) | [ОФ] | 06, 14 | Открыта |
 | 149 | Tengrinews: провалы напряжения в Енбекшиказахском р-не | [tengrinews.kz/home-news/hotim-normalnoy-jizni-jiteli-alma…](https://tengrinews.kz/home-news/hotim-normalnoy-jizni-jiteli-almatinskoy-oblasti-jaluyutsya-605065/) | [СМИ] | 06 | Открыта |
 | 150 | Jancis Robinson: статья о Arba (каменистые почвы долины) | [www.jancisrobinson.com/articles/wwc21-arba-kazakhstan](https://www.jancisrobinson.com/articles/wwc21-arba-kazakhstan) | [СМИ] | 06 | Закрыта для автоматической проверки (403) — проверить в браузере |
 
@@ -270,7 +270,7 @@
 | 202 | — | [nationalbank.kz/rss/get_rates.cfm?fdate=16.11.2026](https://nationalbank.kz/rss/get_rates.cfm?fdate=16.11.2026) | [ОФ] | 09 | Открыта |
 | 203 | — | [qazsu.kz/Потребителям/](https://qazsu.kz/Потребителям/) | [ОФ] | 09 | Открыта |
 | 204 | — | [stat.gov.kz/ru/region/almatyobl/](https://stat.gov.kz/ru/region/almatyobl/) | [ОФ] | 09 | Открыта |
-| 205 | — | [www.azhk.kz/ru/tarify](https://www.azhk.kz/ru/tarify) | [ОФ] | 09 | Открыта |
+| 205 | — | [www.azhk.kz/ru/tarify](https://www.azhk.kz/ru/tarify) | [ОФ] | 09, 14 | Открыта |
 | 206 | — | [www.esalmaty.kz/images/docs/2025/2609112312-x-1.pdf](https://www.esalmaty.kz/images/docs/2025/2609112312-x-1.pdf) | [ОФ] | 09 | Открыта |
 | 207 | — | [arbawine.com/ru/order](https://arbawine.com/ru/order) | [С] | 09 | Открыта |
 | 208 | — | [airpress.kz/economics/fermeram-vozmeshhenie-zatrat-poliv-…](https://airpress.kz/economics/fermeram-vozmeshhenie-zatrat-poliv-80-proczentov/) | [СМИ] | 09 | Открыта |
@@ -482,6 +482,33 @@
 | 404 | the-buyer.net — Tasting the wines of Kazakhstan | [the-buyer.net/wine/tasting-the-wines-of-kazakhstan](https://the-buyer.net/wine/tasting-the-wines-of-kazakhstan) | [СМИ] | 13 | Открыта |
 | 405 | weproject.media — Органическое вино… (Chateau Karakemer) | [weproject.media/articles/detail/organicheskoe-vino-yablok…](https://weproject.media/articles/detail/organicheskoe-vino-yabloki-i-korpeshki-kak-vozrozhdat-traditsionnoe-proizvodstvo-v-almaty/) | [СМИ] | 13 | Открыта |
 | 406 | nur.kz — Казахстанские виноделы объединились | [www.nur.kz/1082538-kazakhstanskie-vinodely-obedinilis.html](https://www.nur.kz/1082538-kazakhstanskie-vinodely-obedinilis.html) | [СМИ] | 13 | Открыта |
+
+### 14
+
+| № | Источник | Ссылка | Тип | Где использован | Проверка 16.11.2026 |
+|---|---|---|---|---|---|
+| 407 | Приточная установка АБК: вентилятор EC — 1000 Lux-FC (вентилятор EC) | [breezart.ru/selahu/sheetsbd/1000_Lux-FC.pdf](https://breezart.ru/selahu/sheetsbd/1000_Lux-FC.pdf) | [Дилер/Магазин] | 14 | Открыта |
+| 408 | — | [www.pogodaiklimat.ru/history/36894.htm](http://www.pogodaiklimat.ru/history/36894.htm) | [Кат] | 14 | Открыта |
+| 409 | — | [www.pogodaiklimat.ru/station/36894.htm](http://www.pogodaiklimat.ru/station/36894.htm) | [Кат] | 14 | Открыта |
+| 410 | — | [api.grundfos.com/literature/Grundfosliterature-1073108.pdf](https://api.grundfos.com/literature/Grundfosliterature-1073108.pdf) | [Кат] | 14 | Открыта |
+| 411 | — | [api.grundfos.com/literature/Grundfosliterature-145819.pdf](https://api.grundfos.com/literature/Grundfosliterature-145819.pdf) | [Кат] | 14 | Открыта |
+| 412 | — | [assets.danfoss.com/documents/272870/AJ300847815559en-0001…](https://assets.danfoss.com/documents/272870/AJ300847815559en-000101.pdf) | [Кат] | 14 | Открыта |
+| 413 | — | [ecoportal.kz/Rubric/RubService/LoadFile/4687](https://ecoportal.kz/Rubric/RubService/LoadFile/4687) | [Кат] | 14 | Открыта |
+| 414 | — | [modernization.kz/api/uploads/uploads/documents/22-11-2025…](https://modernization.kz/api/uploads/uploads/documents/22-11-2025/svod-potrebnost-2026-2029-gody.pdf) | [Кат] | 14 | Открыта |
+| 415 | — | [prod.xylem.com/siteassets/brand/lowara/resources/technica…](https://prod.xylem.com/siteassets/brand/lowara/resources/technical-brochure/191002071_m_01-2024_esv-50hz_en.pdf) | [Кат] | 14 | Открыта |
+| 416 | — | [www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F_…](https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F_EN-datasheet_50Hz.pdf) | [Кат] | 14 | Открыта |
+| 417 | — | [zakon.uchet.kz/rus/docs/V1500010403](https://zakon.uchet.kz/rus/docs/V1500010403) | [НПА/НТД] | 14 | Открыта |
+| 418 | — | [zakon.uchet.kz/rus/docs/V2000021269](https://zakon.uchet.kz/rus/docs/V2000021269) | [НПА/НТД] | 14 | Открыта |
+| 419 | — | [zakon.uchet.kz/rus/docs/V2100022057](https://zakon.uchet.kz/rus/docs/V2100022057) | [НПА/НТД] | 14 | Открыта |
+| 420 | — | [zakon.uchet.kz/rus/docs/Z1800000204](https://zakon.uchet.kz/rus/docs/Z1800000204) | [НПА/НТД] | 14 | Открыта |
+| 421 | — | [esalmaty.kz/ru/business-tariffs](https://esalmaty.kz/ru/business-tariffs) | [ОФ] | 14 | Открыта |
+| 422 | — | [kegoc.kz/en/about/investicionnye-proekty/18393/](https://kegoc.kz/en/about/investicionnye-proekty/18393/) | [ОФ] | 14 | Открыта |
+| 423 | — | [www.azhk.kz/images/260407-z-3.xlsx](https://www.azhk.kz/images/260407-z-3.xlsx) | [ОФ] | 14 | Открыта |
+| 424 | — | [www.azhk.kz/images/260804-x-1.xlsx](https://www.azhk.kz/images/260804-x-1.xlsx) | [ОФ] | 14 | Открыта |
+| 425 | Источник мощностей — таблица АЖК «Информация о резерве, наличии свободных и доступных мощностей… сетей 35 кВ и | [www.azhk.kz/images/aaa/tech-nine/9.pdf](https://www.azhk.kz/images/aaa/tech-nine/9.pdf) | [ОФ] | 14 | Открыта |
+| 426 | — | [www.azhk.kz/ru/podklyuchenie-k-setyam-elektrosnabzheniya](https://www.azhk.kz/ru/podklyuchenie-k-setyam-elektrosnabzheniya) | [ОФ] | 14 | Открыта |
+| 427 | — | [www.azhk.kz/ru/spetsialnye-razdely/all-graphics](https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics) | [ОФ] | 14 | Открыта |
+| 428 | — | [www.gov.kz/memleket/entities/water/press/news/details/117…](https://www.gov.kz/memleket/entities/water/press/news/details/1174197?lang=ru) | [ОФ] | 14 | Открыта |
 
 ## 3. Неоткрывшиеся ссылки и их влияние на выводы
 

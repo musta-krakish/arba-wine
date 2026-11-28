@@ -1,0 +1,13 @@
+2026-11-28T16:48:47Z 9
+=== SUBSTATIONS / TRANSFORMERS / PLANTS ===
+way/1103905577 43.58363,78.26526 d_zavod=2.66 km d_vin=3.67 {'name': 'ПС Чилик', 'power': 'substation', 'voltage': '220000;110000;35000;10000'}
+way/1031905821 43.59497,78.25543 d_zavod=4.12 km d_vin=5.13 {'landuse': 'industrial', 'layer': '-1', 'name': 'АлматыЭнергоСбыт', 'power': 'plant'}
+=== LINES ===
+Counter({('line', '220000'): 3, ('line', None): 3, ('line', '110000'): 1})
+way/835540724 line V=220000 dF=0.814 km at 43.57311,78.29463 dV=0.997 at 43.56820,78.30485 len=227.42 tags={'cables': '3', 'circuits': '1', 'voltage': '220000'}
+way/835540723 line V=220000 dF=0.867 km at 43.57365,78.29469 dV=1.048 at 43.56862,78.30514 len=97.95 tags={'cables': '3', 'circuits': '1', 'operator': 'KEGOC', 'voltage': '220000'}
+way/1254155914 line V=110000 dF=1.804 km at 43.58328,78.28760 dV=1.932 at 43.57262,78.31551 len=22.11 tags={'circuits': '2', 'voltage': '110000'}
+way/1254155912 line V=None dF=2.441 km at 43.58605,78.27371 dV=3.420 at 43.58605,78.27371 len=0.23 tags={}
+way/1254155911 line V=None dF=2.459 km at 43.58631,78.27389 dV=3.436 at 43.58631,78.27389 len=0.20 tags={}
+way/486119889 line V=220000 dF=2.560 km at 43.58257,78.26551 dV=3.566 at 43.58257,78.26551 len=109.01 tags={'cables': '3', 'voltage': '220000'}
+way/1254155913 line V=None dF=2.561 km at 43.58467,78.26846 dV=3.564 at 43.58467,78.26846 len=0.09 tags={}
